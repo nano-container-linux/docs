@@ -69,7 +69,7 @@ cascade:
 params:
   docs:
     version: "main"
-  description: "A minimal container host — OCI initrd and PXE boot, a DNS daemon, an OpenPubKey agent."
+  description: "A minimal container host — OCI initrd and PXE boot, an OpenPubKey agent."
   navbar:
     displayTitle: true
     displayLogo: false
