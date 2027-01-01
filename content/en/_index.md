@@ -5,10 +5,10 @@ weight: 10
 
 # nano-container-linux {#nano-container-linux}
 
-A minimal container host — OCI initrd and PXE boot, a DNS daemon, an OpenPubKey agent.
+A minimal container host — OCI initrd and PXE boot, an OpenPubKey agent.
 
 Part of the **Firmware, boot & trust** family of the
-[pure-Go ecosystem](https://go-desktop.github.io/) — 7 modules,
+[pure-Go ecosystem](https://go-desktop.github.io/) — 4 modules,
 all `CGO_ENABLED=0`.
 
 ## What is here {#what-is-here}
